@@ -9,7 +9,9 @@ We are a Brazilian technology company, founded in 2011 and based in Rio de Janei
 - **Intelligent Automation (RPA / Hyperautomation)** — design and delivery of robotic process automation and intelligent document processing (IDP) solutions, built on UiPath and Automation Anywhere.
 - **AI Agents & LLM Solutions** — retrieval-augmented generation (RAG), natural-language-to-query analytics, and domain-specific AI agents integrated into business workflows.
 - **Operations Optimization** — mathematical optimization (constraint programming / CP-SAT) applied to scheduling and resource-allocation problems.
+- **APIs & System Integration** — REST/GraphQL APIs and integrations that keep data flowing between heterogeneous systems.
 - **Cloud, Data & BI** — cloud architecture, data warehousing, and analytics platforms that give decision-makers timely, trustworthy numbers.
+- **Custom Web Development** — modern, tailor-made web applications, from UI/UX design to production delivery.
 
 ## Selected work
 
@@ -26,6 +28,6 @@ UiPath · Automation Anywhere · Soroco · Smart Engines · Voximplant
 
 - 🌐 [hdbsystems.com.br](https://hdbsystems.com.br)
 - ▶️ [YouTube — @HDBSystems](https://www.youtube.com/@HDBSystems)
-- 💼 [LinkedIn](https://www.linkedin.com/in/shsouza)
+- 💼 [LinkedIn](https://www.linkedin.com/company/hdbsystems)
 - 𝕏 [@HDB_Systems](https://x.com/HDB_Systems)
 - ✉️ faleconosco@hdbsystems.com.br
